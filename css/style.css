@@ -1,0 +1,265 @@
+.main-wrapper{
+    width: 100%;
+}
+.main-header{
+    width: 100%;
+    height: 100px;
+    position: fixed;
+    left:0px;
+    top: 0px;
+
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* ロゴのフォント指定と配置設定 */
+.main-header .logo{
+    color: #333;
+    font-size: 35px;
+    font-style: italic;
+    font-weight: 600;
+    margin-left: 30px;
+}
+/* ロゴのフォント指定 大文字の色を変えます */
+.main-header .logo span{
+    color: #0ca62f;
+}
+
+.main-content{
+    width: 100%;
+    margin-top: 100px;
+    padding-top: 100px;
+    min-height: 800px;
+}
+/* グローバルメニューの配置設定、グローバルメニュー */
+.main-header nav ul{
+    display: flex;
+}
+/* 右側に余白を取ることで、メニューがギリギリまで回り込まない且つ
+リストの幅を確保する */
+.main-header > nav > ul > li{
+    font-size: 20px;
+    margin-right: 40px;
+}
+/* リンク文字のフォント設定 */
+.main-header > nav > ul > li > a{
+    color: #333;
+    cursor: pointer;
+    text-decoration: none;
+}
+/* リンク文字にカーソルが当たった時に下線が出現 */
+.main-header > nav > ul > li > a:hover{
+    text-decoration: underline;
+}
+.content-top__bg{
+    background: url(../images/top_bg.jpg)no-repeat 50% 50%;
+    background-size: cover;
+    
+}
+.content-top{
+    margin-top: 300px;
+    text-align: center;
+}
+.content-top > h1{
+    color: #333;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 500;
+    margin-top: 80px;
+}
+.content-top p {
+    color: #333;
+    font-size: 50px;
+    font-style: italic;
+    font-weight: 600;
+    margin-top: 80px;
+}
+
+/* 会社ロゴ 先頭文字部分のフォント指定 */
+.content-top p span {
+    color: #0ca62f;
+}
+.content-service__bg{
+    background:#eeffff ;
+}
+.content-service{
+    width: 85%;
+    margin: 0 auto;
+}
+.content-header{
+    margin-bottom: 50px;
+}
+/* コンテンツのヘッダー用大見出し1フォント、配置設定 メニュー名が入ってます */
+.content-service .content-header h1 {
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+/* コンテンツのヘッダー用中見出し1フォント、配置設定 メニュー名が入ってます */
+.content-service .content-header p {
+    font-size: 18px;
+}
+.content-box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.content-box-child1{
+    background-color: #fff;
+    border: 1px solid #cccccc;
+    min-height: 285px;
+    height: 100%;
+    margin: 0px 15px;
+    width: 300px;
+    padding: 60px 30px;
+}
+/* コンテンツ部分の子要素1 ボックス内のテキスト群を親要素の固定値として指定 */
+.content-box-child1 > .box__text {
+    text-align: center;
+}
+/* コンテンツ部分の子要素1 ボックス内の見出し用フォント、配置設定 */
+.content-box-child1 > .box__text > h2 {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+/* コンテンツ部分の子要素1 ボックス内の絵文字用フォント、配置設定 */
+.content-box-child1 > .box__text > i {
+    font-size: 120px;
+    margin-top: 40px;
+}
+/* コンテンツ部分の子要素1 ボックス内の記事用フォント、配置設定 */
+.content-box-child1 > .box__text > p {
+    margin-top: 45px;
+    line-height: 20px;
+    font-size: 14px;
+    text-align: left;
+}
+/* コンテンツ部分の子要素2 矢印配置設定 */
+.content-box-child2 {
+    margin: 0px 15px;
+    width: 10%;
+}
+
+/* コンテンツ部分の子要素2 ボックス内のテキスト群を親要素の固定値として指定 */
+.content-box-child2 > .box__text {
+    font-size: 50px;
+    font-weight: 600;
+    margin: 0 auto;
+    text-align: center;
+}
+.content-company{
+    width: 85%;
+    margin: 0 auto;
+}
+.content-company .content-header h1 {
+    font-size: 45px;
+    font-weight: 600;
+}
+.content-company > .content-box{
+    display: flex;
+}
+.company-content-box-child1{
+    margin-right: 35px;
+    width: 45%;
+}
+.company-content-box-child1 > .box__text{
+    /* margin 上下　左右 */
+    margin: 20px 0px;
+}
+.company-content-box-child1 > .box__text > h2 {
+    border-left: 4px solid #173844;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+.company-content-box-child1 > .box__text > p {
+    font-size: 15px;
+    line-height: 1.5;
+    padding-left: 15px;
+}
+/* コンテンツ部分の子要素2 GoogleMap地図 */
+.company-content-box-child2 {
+    width: 45%;
+}
+
+/* 地図の幅を設定 */
+.company-content-box-child2 > iframe {
+    width: 100%;
+    margin: 10px 0px;
+}
+.content-contact__bg {
+    background: url('../images/contact_bg.jpg') no-repeat 50% 50%;
+    background-size: cover;
+}
+/* コンテンツ全体のボックス 中央寄せにしてます。 */
+.content-contact {
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* コンテンツのヘッダー用大見出し1フォント、配置設定 */
+.content-contact .content-header h1 {
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* コンテンツのヘッダー用中見出し1フォント、配置設定 */
+.content-contact .content-header p {
+    font-size: 18px;
+}
+/* 特に指定するものはありません */
+.content-contact > .content-box {
+    
+}
+
+/* 項目と入力欄を横並びに設定 */
+.contact-form__label {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+/* 項目の中の文字を左右中央揃えに設定 */
+.contact-form__label > p {
+    width: 20%;
+    background: #000000;
+    font-size: 14px;
+    color: #ffffff;
+    height: 45px;
+    line-height: 45px;
+    margin-right: 4px;
+    text-align: center;
+}
+
+/* 入力欄の高さを設定 */
+.contact-form__label > textarea {
+    height: 200px;
+}
+
+/* 入力欄の外枠のデザイン設定 */
+.contact-form__label > input,
+.contact-form__label > textarea {
+    flex: 1;
+    border: none;
+    outline: none;
+    background-color: #ffffff;
+}
+
+/* コンテンツ部分の要素 送信ボタン用ボックス配置設定 */
+.contact-form__submit {
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* コンテンツ部分の要素 送信ボタン用デザイン設定 */
+.contact-form__submit > input {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 100px;
+}
+.content-box form{
+    width: 100%;
+}
